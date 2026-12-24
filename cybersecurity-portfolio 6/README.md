@@ -10,6 +10,7 @@ Operations lead transitioning into security operations (SOC). This repository do
 ## Projects
 | Project | Summary | Tools |
 |---|---|---|
+| [Microsoft Defender XDR Threat Hunt](projects/mde-threat-hunt) | Investigated a simulated endpoint compromise using nine KQL queries, identified multiple persistence mechanisms, scoped attempted lateral movement, and developed containment and behavioral detection recommendations | Microsoft Defender XDR, KQL, MITRE ATT&CK |
 | [Network Vulnerability Assessment](projects/network-vulnerability-assessment/) | Scanned a lab network, found end-of-life systems and cleartext protocols, and traced RPC and web enumeration against the most vulnerable server to its source | Nmap, Zenmap, Wireshark |
 | [Digital Forensic Investigation](projects/digital-forensic-investigation/) | Investigated a suspected insider data theft on a Windows 11 image, recovering deleted files and tracing browser and USB exfiltration paths | Autopsy |
 | [Security Operations Assessment](projects/security-operations-assessment/) | Reviewed a financial firm's access controls, incident response and network design; rebuilt a 24-account RBAC matrix, traced a RAT's lateral movement through IDS logs, and rewrote firewall rules to default-deny | NIST SP 800-53, 800-61 |
